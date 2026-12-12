@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-624735392920.us-central1.run.app",
+  "ui_url": "https://storage.googleapis.com/project-80597ad9-1ebe-4675-93f-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-cc5904",
+    "chat_replies": 3,
+    "instance": "7067501d",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " faire thou tale.\n\nFall Metser:\nBut my lord, the to take that I do your honestin",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "1dd7bdff",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
